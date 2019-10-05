@@ -13,7 +13,7 @@ Income categories page - Mitchell Fenner - 4<div style="page-break-after: always
 Redraw app UI outline professionally - Mitchell Fenner - 4 <div style="page-break-after: always;"></div>
 PIN Authentication Ian Wixson - 8 hours<div style="page-break-after: always;"></div>
 
-Expected man hours are 16 hours per student<div style="page-break-after: always;"></div>
+Expect 16 hours per student<div style="page-break-after: always;"></div>
 We have four team members - So 64 hours will be put in by the team for this sprint<div style="page-break-after: always;"></div>
 
 Breaking stories into specific tasks<div style="page-break-after: always;"></div>
