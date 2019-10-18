@@ -1,1 +1,1 @@
-Welcome to the Budget-Minimalism wiki!
+Links are on the right --------------->
