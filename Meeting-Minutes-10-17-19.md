@@ -1,6 +1,4 @@
-# Planning Sprint 2
-
-## Distribution of work and hours
+## Planning Sprint 2 - Distribution of work and hours
 
  - Mitchell Fenner - Write backend Java for Expense categories screen `4`  
  - Mitchell Fenner - Write backend Java for Income categories screen `4`
