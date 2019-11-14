@@ -1,4 +1,4 @@
-## Thoughts on Sprint 2 Presentation and Progress
+## Thoughts on Sprint 2 Presentation and Progress (Oct 31)
  - The presentation went well, we're proud of how we described our progress and app so far
  - We were ambitious in planning our sprint 2 goals, but now that we have more information we should be better able to plan and prepare for our sprint 3
  - A lot of time was spent organizing and tidying up the GitHub page. It has been more difficult than we expected to get the branches and merges working properly
