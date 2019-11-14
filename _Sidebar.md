@@ -16,3 +16,4 @@ Meeting Minutes (2019)
  - [[November 5th|Meeting Minutes Nov 5th]]
  - [[November 7th|Meeting Minutes Nov 7th]]
  - [[November 13th|Meeting Minutes Nov 13th]]
+ - [[November 14th|Meeting Minutes Nov 14th]]
