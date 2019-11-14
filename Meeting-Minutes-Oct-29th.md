@@ -1,4 +1,4 @@
-## Met from 6:45 to 10:15
+### Met from 6:45 to 10:15
  - We attempted to integrate all our android studio projects into one
  - Mohammed got the fire base login implementation working on his machine but we weren't able to merge it with the existing project.
  - Nahidul got the splash screen working on his machine but couldn't integrate it with the main project
