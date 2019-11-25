@@ -10,7 +10,7 @@
  - Put submit button on income and expense category pages `30 minutes - Ian Wixson`
  - Finish the view pages `4 hours - Ian Wixson`
  - Make developer info page UI or link to GitHub `1 hour - Ian Wixson`
- - Make the UI truly consistent across all pages `4 hours - Mitchell Fenner`
+ - Make the UI truly consistent across all pages `8 hours - Mohammed Rahin`
  - Remove the top pale green activity bar `1 hour - Mitchell Fenner`
  - Make sure all buttons are spaced evenly in menus  `Mitchell Fenner`
  - Make main menu floating action button a gear not a back icon `Mitchell Fenner`  
