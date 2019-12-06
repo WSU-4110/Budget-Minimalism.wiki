@@ -1,6 +1,5 @@
 ## Planning Sprint 3
 ### Java and Firebase implementations:
- - Implement database methods which store category input `16 hours - Rahin`
  - Implement database methods which present user input on view pages `16 hours - Nahidul`
  - Implement method to catch improper user input in login page - `2 hours - Nahidul`
  - Make method to sum up all expenses which were stored `4 hours - Nahidul`
